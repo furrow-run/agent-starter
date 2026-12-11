@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/furrow-run/agent-starter/security/advisories/new
+    about: Please report security problems privately instead of opening a public issue.
+  - name: Docs
+    url: https://github.com/furrow-run/docs
+    about: Setup steps and reference for Furrow.

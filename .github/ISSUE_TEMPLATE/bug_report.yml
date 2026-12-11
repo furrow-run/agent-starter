@@ -1,0 +1,28 @@
+name: Bug report
+description: The starter agent doesn't work the way the README says it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran, what you expected, and what happened instead. Paste any error. Leave out your API keys.
+    validations:
+      required: true
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Which agent
+      options:
+        - agent.mjs (JavaScript)
+        - agent.py (Python)
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Versions
+      description: "furrow, Node, Python"
+      placeholder: "furrow 0.2.3, Node 22, Python 3.12"
+    validations:
+      required: true

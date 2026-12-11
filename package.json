@@ -1,0 +1,20 @@
+{
+  "name": "furrow-agent-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The smallest working Furrow agent, in JavaScript and Python. Copy it and plug in your model.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check agent.mjs && python -m py_compile agent.py"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  }
+}
